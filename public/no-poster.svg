@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="450" viewBox="0 0 300 450" role="img" aria-label="Нет постера">
+  <rect width="300" height="450" fill="#e8ebef" />
+  <rect x="70" y="150" width="160" height="110" rx="8" fill="none" stroke="#a9b2be" stroke-width="4" />
+  <path d="M85 245 L125 200 L155 235 L180 205 L215 245" fill="none" stroke="#a9b2be" stroke-width="4" stroke-linejoin="round" />
+  <circle cx="195" cy="180" r="12" fill="#a9b2be" />
+  <text x="150" y="310" font-family="Arial, sans-serif" font-size="18" fill="#8b95a3" text-anchor="middle">Нет постера</text>
+</svg>
